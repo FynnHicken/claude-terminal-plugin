@@ -1,0 +1,11 @@
+{
+  "name": "terminal",
+  "displayName": "Terminal Tools for Claude",
+  "version": "1.0.0",
+  "description": "Gives Claude direct access to the macOS zsh terminal, directory inspection, and system environment via MCP.",
+  "author": {
+    "name": "Fynn Hicken"
+  },
+  "license": "MIT",
+  "keywords": ["terminal", "shell", "zsh", "macos", "cli"]
+}

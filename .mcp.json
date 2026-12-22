@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "terminal": {
+      "command": "/opt/homebrew/bin/node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/server/index.mjs"
+      ]
+    }
+  }
+}
